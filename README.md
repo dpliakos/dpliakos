@@ -5,7 +5,6 @@ I write code, obsess over systems' health, and strive for pragmatic designs for 
 
 🧬 OSS projects 🧬
 
-- **[hirst](https://github.com/dpliakos/hirst)**: links in your notes that open the work they're about (an editor at a line, a terminal in a folder, the tab where an agent is running). Go, Linux.
 - **[dekonf](https://github.com/dpliakos/dekonf)**: a command-line tool for switching between versions of configuration files with secrets. Go.
 - **[OpenSCN](https://gitlab.com/openscn)**: an open-source IoT hub I founded and built with a student community, 2019–2023. Node.js, NestJS, Python, MQTT.
 
